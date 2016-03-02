@@ -1,1 +1,1 @@
-Welcome to the GazzeriOnHaskell wiki!
+ギャザリオンを抽象化した[https://github.com/demarche/GazzeriOnHaskell/wiki/Gazzerion%E5%89%87](Gazzerion則)の実装です．
